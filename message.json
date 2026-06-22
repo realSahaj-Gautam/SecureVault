@@ -1,0 +1,10 @@
+{
+    "from": "alice",
+    "to": "bob",
+    "secret_name": "github_api_key",
+    "ciphertext": "FnmYvSFkVdqLv6yck9USxhw1OMjxlfMg+G2G9VgjiJA=",
+    "encrypted_aes_key": "TGNYFTeq1UDwywQ29bVM19SylEPdsbz8RfN+ofgeJnfXnun1PpQsHijRRt6t3NlMr0idE18G2XpeAruf0wdWD1negmDuLntgQKkBEqDKWhM9KbkzhaO2YIyFc+9iRzmed3mh2IlAkVVWH/IcxPxOdPHRBJ+Q9pbxBYpZCTM8d0hc8++p6qlfGmZLN7RrfMrRLhNtequXLthTgfWdioH4wZ+3ZPg1egwzDR8CfOhkbE+Z1HIwOn4n1VUKyIUIcaQ/8apJUNcNAYGWquNl9L+uLatkpprUo2t51d01e0ychfwU/kzYTx8VnRywNhxM1gtyYF1Ndxej0c9zr323zB+c5g==",
+    "iv": "eGq7/YGwf5PvmFYMHm73BA==",
+    "hmac": "0vtEg0EdAs+DuuJafOakP7VZNDKfKgZuibMWst69rwk=",
+    "signature": "jshqQwsqPmos0TlRPMAkMRRSSBPwdWklXG7xvjgnFj1/Ph0bw+SwK57IM5zwlrnnbOPSz7L6bHd8aiHTqLIRZPg3jNa1uOkBemlCEeEemEv1+XdjULMbe0mOymjZLEptldFWNPWJjRoUFmh2emn7JVH3I49N4zv9Zen09sbuVHuL/P48L9QGgZSoo28bMDQCXHHL7E1IfkVEx9ebuV0shW8nxODP928AZzf3rCyUl3QWAL3+miFf6/K/dKNvHN+xtzJgwwDb+eFvACvOUZRUlOkGrVHJABfAxLfCce4vJbBt28LCGLZcOkt/G2ELxgHUj16qccOXTgYKRpvrvtSoUw=="
+}
